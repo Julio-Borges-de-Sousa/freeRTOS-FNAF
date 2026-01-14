@@ -1,0 +1,7 @@
+/home/julio/UFC/SO2/projeto_final/build/_deps/picotool/picotool
+/home/julio/UFC/SO2/projeto_final/build/_deps/picotool/picotoolTargets.cmake
+/home/julio/UFC/SO2/projeto_final/build/_deps/picotool/picotoolTargets-release.cmake
+/home/julio/UFC/SO2/projeto_final/build/_deps/picotool/picotoolConfig.cmake
+/home/julio/UFC/SO2/projeto_final/build/_deps/picotool/picotoolConfigVersion.cmake
+/home/julio/UFC/SO2/projeto_final/build/_deps/picotool/enc_bootloader.elf
+/home/julio/UFC/SO2/projeto_final/build/_deps/picotool/enc_bootloader_mbedtls.elf

@@ -1,0 +1,2 @@
+/home/julio/UFC/SO2/projeto_final/build/_deps/picotool-build/enc_bootloader/CMakeFiles/edit_cache.dir
+/home/julio/UFC/SO2/projeto_final/build/_deps/picotool-build/enc_bootloader/CMakeFiles/rebuild_cache.dir

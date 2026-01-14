@@ -1,0 +1,14 @@
+# Target labels
+ picotoolBuild
+# Source files and their labels
+/home/julio/UFC/SO2/projeto_final/build/CMakeFiles/picotoolBuild
+/home/julio/UFC/SO2/projeto_final/build/CMakeFiles/picotoolBuild.rule
+/home/julio/UFC/SO2/projeto_final/build/CMakeFiles/picotoolBuild-complete.rule
+/home/julio/UFC/SO2/projeto_final/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule
+/home/julio/UFC/SO2/projeto_final/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule
+/home/julio/UFC/SO2/projeto_final/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule
+/home/julio/UFC/SO2/projeto_final/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule
+/home/julio/UFC/SO2/projeto_final/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule
+/home/julio/UFC/SO2/projeto_final/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule
+/home/julio/UFC/SO2/projeto_final/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule
+/home/julio/UFC/SO2/projeto_final/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule
